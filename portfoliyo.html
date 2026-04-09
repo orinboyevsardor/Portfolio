@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Portfolio</title>
+        <link rel="stylesheet" href="./css/shared.css">
+        <link rel="stylesheet" href="./css/main__css.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    </head>
+    <body>
+        <!--Header section-->
+        <header class="main-header">
+            <div class="container">
+                <div class="main-header__brand">
+                    <a href="#">
+                        <img src="./images/logo.png" alt="logotip">
+                    </a>
+                </div>
+
+                <nav class="main-navigation">
+                    <ul class="main-navigation__items">
+                        <li class="main-navigation__item active">
+                            <a href="#">Asosiy</a>
+                        </li>
+                        <li class="main-navigation__item">
+                            <a href="#about-me">Men haqimda</a>
+                        </li>
+                        <li class="main-navigation__item">
+                            <a href="#services">Texnik bilimlarim</a>
+                        </li>
+                        <li class="main-navigation__item">
+                            <a href="#portfoliyo">Partfoliyo</a>
+                        </li>
+                        <li class="main-navigation__item">
+                            <a href="#blog">Blog</a>
+                        </li>
+                        <li class="main-navigation__item">
+                            <a href="./html/contact.html">Bog'lanish</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <!--/Header section-->
+
+        <!--Main section-->
+        <div class="container">
+            <section class="main-section">
+                <div class="main-section__info">
+                    <h4 class="main-section__welcome to-uppercase">Salom hammaga</h4>
+                    <h1 class="main-section__introduction to-uppercase">I am Orinboyev</h1>
+                    <h3 class="main-section__position to-uppercase">Havaskor dasturchi</h3>
+                    <div class="main-section__social-networks">
+                        <a href="https://t.me/devnestuz" id="telegram">
+                            <i class="fa-brands fa-telegram"></i>
+                        </a>
+                        <a href="https://youtube.com/channel/UCdFgK4Qu-o61dqg3_C7IFVA?si=eTyBlhWo8dcfooC1" id="youtube">
+                                <i class="fa-brands fa-youtube"></i>
+                        </a>
+                        <a href="https://instagram.com/sardarbek702" id="instagram">
+                            <i class="fa-brands fa-square-instagram"></i>
+                        </a>
+                    </div>
+                    <button class="button main-section__action" type="button">Ishlarimnni ko'rish</button>
+                </div>
+                <div class="main-section__image">
+                    <img src="./images/_main_image.png" alt="Image">
+                </div>
+            </section>
+            <div class="clearfix"></div>
+        </div>
+        <!--/Main section-->
+
+
+        <!--About me section-->
+        <div class="container">
+            <section class="about-me" id="about-me">
+                <div class="about-me__image">
+                    <img src="./images/about-me.jpg" alt="About me image">
+                </div>
+                <div class="about-me__info">
+                    <h5 class="section-subtitle">
+                        Men haqimda
+                        <span class="blur-line"></span>
+                    </h5>
+                    <h3 class="section-title">
+                        Havaskor dasturchi
+                    </h3>
+                    <p class="about-me__description">
+                        Salom, men Sardor O'rinboyevman. Hozirda dasturlashni o‘rganayotgan havaskor dasturchiman. Asosiy maqsadim — doimiy ravishda yangi bilimlarni o‘zlashtirib, real loyihalar orqali tajriba orttirish. Mening yo‘nalishim Python va web dasturlash bo‘lib, kelajakda professional dasturchi sifatida o‘z loyihalarimni yaratishni niyat qilganman.
+                    </p>
+                    <button type="button" class="button to-uppercase about-me__action">
+                        CV ko'chirib olish
+                    </button>
+                </div>
+            </section>
+            <div class="clearfix"></div>
+        </div>
+        <!--/About me section-->
+
+        <!--Services section-->
+        <div class="container">
+            <section class="services" id="services">
+                <h5 class="section-subtitle">
+                    
+                    <span class="blur-line"></span>
+                </h5>
+                <h2 class="section-title">
+                    Mening texnik <br>
+                    bilimlarim
+                </h2>
+
+                <div class="services__cards">
+                    <div class="service__card">
+                        <img src="./images/images.png" alt="Icon" class="service_card_icon">
+                        <h5 class="service-card__title">Backend Dasturlash</h5>
+                        <p class="service-card__description">
+                            Python va Django freymvorki yordamida murakkab va xavfsiz veb-tizimlar yaratish. Ma'lumotlar bazasi (PostgreSQL) bilan ishlash va yuqori yuklamalarga chidamli arxitektura qurish. 
+                        </p>
+                        <a href="#" class="service-card__link">
+                            Batafsil
+                        </a>
+                    </div>
+                    <div class="service__card">
+                        <img src="./images/frontentd.png" alt="Icon" class="service_card_icon">
+                        <h5 class="service-card__title">Frontend Dasturlash</h5>
+                        <p class="service-card__description">
+                            HTML5, CSS3,Bootstrapt va zamonaviy metodologiyalar yordamida interaktiv va moslashuvchan (responsive) veb-saytlar yaratish. Foydalanuvchi uchun qulay interfeys (UI/UX) va saytning barcha qurilmalarda sifatli ko'rinishini ta'minlash.
+                        </p>
+                        <a href="#" class="service-card__link">
+                            Batafsil
+                        </a>
+                    </div>
+                    <div class="service__card">
+                        <img src="./images/postgresdb-remote-monitoring.png" alt="Icon" class="service_card_icon">
+                        <h5 class="service-card__title">Ma'lumotlar Bazasi bilan Ishlash (SQL)</h5>
+                        <p class="service-card__description">
+                            PostgreSQL va boshqa relyatsion ma'lumotlar bazalarini loyihalash, optimallashtirish va boshqarish. Murakkab so'rovlar (queries) yozish va ma'lumotlar strukturasini xavfsiz arxitekturada qurish 
+                        </p>
+                        <a href="#" class="service-card__link">
+                            Batafsil
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!--Clients-->
+
+        <!-- Blog section -->
+        <div class="container">
+            <section class="blog" id="blog">
+                <div class="section-subtitle">
+                    Mening ishlarim
+                    <span class="blur-line"></span>
+                </div>
+                <div class="section-title">
+                    Oxirgi loixalarim
+                </div>
+                <div class="blog-items">
+                    <div class="blog-item">
+                        <div class="blog-item__image">
+                            <img src="./images/blog.png" alt="rasm">
+                        </div>
+                        <div class="blog_item-info">
+                            <div class="blog-item__main-info">
+                                <span class="blog-item__author">
+                                    <i class="fa fa-user"></i>
+                                    Admin post</span>
+                                <span class="blog-item__date">
+                                    <i class="fa fa-calendar"></i>
+                                    Feb 5,2026</span>
+                            </div>
+                            <h5 class="blog-item__title">
+                                Mening ishim...
+                            </h5>
+                            <p class="blog-item-descripiton">
+                                Asosan ikki qisimdan iborat 1-Yangiliklar 2-Account qismlaridan iborat
+                            </p>
+                            <a class="blog-item__learn-more " href="https://github.com/orinboyevsardor">Ko'proq o'qish</a>
+                        </div>
+                    </div>
+                    <div class="blog-item">
+                        <div class="blog-item__image">
+                            <img src="./images/blog2.png" alt="rasm">
+                        </div>
+                        <div class="blog_item-info">
+                            <div class="blog-item__main-info">
+                                <span class="blog-item__author">
+                                    <i class="fa fa-user"></i>
+                                    Admin post</span>
+                                <span class="blog-item__date">
+                                    <i class="fa fa-calendar"></i>
+                                    Dec 15,2025</span>
+                            </div>
+                            <h5 class="blog-item__title">
+                                Mening ishim...
+                            </h5>
+                            <p class="blog-item-descripiton">
+                                web sahifani clounladim.Keyingi loihamda bootstrap ishlatishni o'rgandim
+                            </p>
+                            <a class="blog-item__learn-more"  href="https://github.com/orinboyevsardor">Ko'proq o'qish</a>
+                        </div>
+                    </div>
+                    <div class="blog-item">
+                        <div class="blog-item__image">
+                            <img src="./images/blog3.png" alt="rasm">
+                        </div>
+                        <div class="blog_item-info">
+                            <div class="blog-item__main-info">
+                                <span class="blog-item__author">
+                                    <i class="fa fa-user"></i>
+                                    Admin post</span>
+                                <span class="blog-item__date">
+                                    <i class="fa fa-calendar"></i>
+                                    Aug 25,2025</span>
+                            </div>
+                            <h5 class="blog-item__title">
+                                Mening ishim...
+                            </h5>
+                            <p class="blog-item-descripiton">
+                                Devnet_uz telegram kanalini yartdim.Batafsil telgram kanalimda
+                            </p>
+                            <a class="blog-item__learn-more" href="https://t.me/DevNest_uz">Ko'proq o'qish</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <!--Footer section-->
+        <footer>
+            <div class="container footer">
+                <div class="footer__brand">
+                    <img src="./images/logo.png" alt="Logo">
+                </div>
+                <nav class="footer_navigation">
+                    <ul class="footer_navigation_items">
+                        <li class="footer__navigation-item">
+                            <a href="#">Asosiy</a>
+                        </li class="footer__navigation-item">
+                        <li class="footer__navigation-item">
+                            <a href="#">Men haqimda</a>
+                        </li>
+                        <li class="footer__navigation-item">
+                            <a href="#">bilimlarim</a>
+                        </li>
+                        <li class="footer__navigation-item">
+                            <a href="#">Portfolio</a>
+                        </li>
+                        <li class="footer__navigation-item">
+                            <a href="#">Loihalarim</a>
+                        </li>
+                    </ul>
+                </nav>
+                <ul class="footer__socials">
+                    <li class="footer__social">
+                        <a href="#">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                    </li>
+                    <li class="footer__social">
+                        <a href="#">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </li>
+                    <li class="footer__social">
+                        <a href="#">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                    </li>
+                </ul>
+                <p class="footer__text">
+                    Etiboringiz uchun rahmat
+                </p>
+            </div>
+        </footer>
+
+    </body>
+</html>
